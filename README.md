@@ -1,6 +1,8 @@
 # 孩子怎么识别 AI 幻觉？先查原句，再查出处
 
-[Andy](https://github.com/AIPMAndy) · [星觉教育 AwakeEDU](https://game.a6no1.cn/kids/)　·　家庭 AI 小研究 04　·　[四页打印版](family.pdf)
+[Andy](https://github.com/AIPMAndy) · [星觉教育官网 · AwakeEDU](https://kid.a6no1.cn/)　·　家庭 AI 小研究 04　·　[四页打印版](family.pdf)
+
+[在星觉教育在线阅读本篇](https://kid.a6no1.cn/guides/kids-ai-fact-check/) · [全部 7 篇家长教程](https://kid.a6no1.cn/guides/)
 
 AI 给出一个像模像样的出处，先请孩子当一次**图书馆管理员**。问两件事就能开始。第一，架子上真有这份资料吗？第二，翻开以后，里面真有这句话吗？
 
