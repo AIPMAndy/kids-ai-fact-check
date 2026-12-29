@@ -47,3 +47,7 @@ AI 给出一个像模像样的出处，先请孩子当一次**图书馆管理员
 家长负责设备，遵守学校与所用服务的要求。示例均可在纸上完成。不要公开儿童的资料、作品原件或聊天截图。
 
 [使用与改编 · CC BY 4.0](LICENSE)　·　[参与改进](CONTRIBUTING.md)
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
